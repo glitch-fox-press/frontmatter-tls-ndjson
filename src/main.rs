@@ -8,3 +8,5 @@ fn main() {
         println!("{{\"file\":\"{}\",\"frontmatter\":\"{}\"}}", p, fm);
     }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
