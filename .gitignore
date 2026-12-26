@@ -1,0 +1,8 @@
+# local ignores - glitch-fox-press
+.vscode/
+.env.*.local
+*.log
+.pytest_cache/
+.idea/
+.env.local
+target/
