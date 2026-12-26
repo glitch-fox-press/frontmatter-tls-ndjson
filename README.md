@@ -1,0 +1,1 @@
+Reads a TOML config of markdown cert runbooks, extracts YAML frontmatter blocks, and writes plain uncolored NDJSON records to stdout.
